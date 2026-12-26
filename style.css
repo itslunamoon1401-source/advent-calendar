@@ -37,7 +37,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 74px;
+  height: 84px;
   gap: 16px;
 }
 
@@ -49,9 +49,11 @@ body {
 
 .logo__img {
   display: block;
-  height: 54px;
+  height: 70px;
   width: auto;
+  max-width: 240px;
   object-fit: contain;
+  flex-shrink: 0;
 }
 
 .nav {
@@ -378,10 +380,15 @@ body {
 }
 
 .footer__logo {
-  height: 44px;
+  height: 64px;
   width: auto;
+  max-width: 220px;
+  object-fit: contain;
+  flex-shrink: 0;
   display: block;
   border-radius: 6px;
+}
+
 }
 
 .footer__title {
